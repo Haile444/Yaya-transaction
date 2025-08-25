@@ -30,7 +30,10 @@ A simple dashboard to monitor transactions from YaYa Wallet using their sandbox 
 
 1. Clone the repository:
 
-```bash   Install dependencies:
+```bash
+git clone https://github.com/Haile444/Yaya-transaction.git
+cd yaya-transactions
+Install dependencies:
 
 npm install
 # or
@@ -50,11 +53,23 @@ YAYA_API_BASE=https://sandbox.yayawallet.com
 
 # Allowed origin for requests (development only)
 ALLOWED_ORIGIN=http://localhost:3000
+Install dependencies:
 
-
-Running the Project
-npm run dev
+npm install
 # or
-yarn dev
-git clone https://github.com/yourusername/yaya-transactions.git
-cd yaya-transactions
+yarn
+
+
+Create a .env.local file in the project root:
+
+# Your Yaya Wallet sandbox API key
+YAYA_API_KEY=your-sandbox-api-key
+
+# Your Yaya Wallet sandbox API secret
+YAYA_API_SECRET=your-sandbox-api-secret
+
+# Base URL for Yaya Wallet Sandbox API
+YAYA_API_BASE=https://sandbox.yayawallet.com
+
+# Allowed origin for requests (development only)
+ALLOWED_ORIGIN=http://localhost:3000
